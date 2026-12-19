@@ -1,6 +1,6 @@
 ---
 name: sigmaos-gog-maintenance
-description: Maintain SigmaOS-gog (sigmaos): GOG Galaxy client launcher.
+description: "Maintain SigmaOS-gog (sigmaos): GOG Galaxy client launcher."
 ---
 
 # SigmaOS-gog Maintenance & Parity Skill
