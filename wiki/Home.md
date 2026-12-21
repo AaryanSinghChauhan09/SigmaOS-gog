@@ -4,7 +4,7 @@ GOG Galaxy client launcher.
 
 ## Overview
 
-`SigmaOS-gog` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-gog` — GOG Galaxy client launcher. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
