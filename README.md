@@ -7,6 +7,17 @@
 - **Tests:** `tests/` present
 - **Provides:** `gog_launcher`
 
+## CLI
+
+```
+sigmaos-gog — SigmaOS GOG Galaxy client launcher
+
+Usage: sigmaos-gog [app-args...]
+
+Candidates (first available wins): gog:gogdl
+Set SIGMAOS_GOG_APPS="app1:app2" to override.
+```
+
 ## Next milestone
 
 desktop integration
