@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  gog_launcher
+- Provides:  `gog_launcher`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
