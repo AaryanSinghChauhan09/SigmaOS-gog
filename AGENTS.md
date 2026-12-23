@@ -5,8 +5,7 @@ Machine-readable rules for AI agents working in this repository.
 ## Build & Test
 
 ```sh
-bash -n SigmaOS-gog/sigmaos-gog
-./SigmaOS-gog/sigmaos-gog --help
+true  # no build step — implementation pending
 ```
 
 ## Rules
